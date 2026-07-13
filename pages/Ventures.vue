@@ -83,10 +83,10 @@
         </b-col>
         <b-col sm="12" md="6">
           <h6>
-            <i><a href="https://akojan.com" target="_blank">Akojan.com</a></i>
+            <i><a href="https://eparkmo.com" target="_blank">eParkMo.com</a></i>
           </h6>
-          <h4>Akojan</h4>
-          <p>Akojan is an API-first booking platform for parking spaces that enables service booking apps and web applications to seamlessly integrate parking functionality into their ecosystems. Built with developers in mind, Akojan provides a comprehensive RESTful API that allows any platform to offer parking reservations without building the infrastructure from scratch. The platform connects parking space owners with drivers, optimizing utilization rates and reducing urban congestion through real-time availability, dynamic pricing, and automated reservation management.</p>
+          <h4>eParkMo</h4>
+          <p>eParkMo is an API-first booking platform for parking spaces that enables service booking apps and web applications to seamlessly integrate parking functionality into their ecosystems. Built with developers in mind, eParkMo provides a comprehensive RESTful API that allows any platform to offer parking reservations without building the infrastructure from scratch. The platform connects parking space owners with drivers, optimizing utilization rates and reducing urban congestion through real-time availability, dynamic pricing, and automated reservation management.</p>
         </b-col>
       </b-row>
     </b-container>
