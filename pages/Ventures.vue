@@ -79,12 +79,39 @@
               Wagey
             </h2>
             <p class="venture-company">
-              Wagey Solutions Incorporated, Philippines
+              Wagey Technologies Inc., Philippines
             </p>
             <p class="venture-desc">
-              Wagey is a payroll and workforce management platform that streamlines attendance tracking and payroll processing for businesses of all sizes. With GPS-enabled clock-ins, QR-based attendance, and flexible scheduling, it ensures accurate time tracking and effortless payroll computation, including automated 13th month pay and exportable reports.
+              Wagey is a payroll and attendance platform that connects scheduling, verified attendance, review, payroll computation and salary release in one system. Attendance is captured at the source and feeds directly into payroll, with rates applied according to company policy. Salaries are disbursed through supported payment channels, with payslips delivered and acknowledged in the app.
             </p>
             <span class="venture-link">WageyApp.com</span>
+          </div>
+        </a>
+      </b-col>
+
+      <b-col
+        sm="12"
+        md="6"
+        class="venture-col"
+        data-aos="fade-up"
+        data-aos-duration="800"
+        data-aos-offset="120"
+      >
+        <a class="venture-card" href="https://www.covenexlabs.com" target="_blank" rel="noopener">
+          <div class="venture-media venture-media--wordmark">
+            <span class="venture-wordmark">Covenex</span>
+          </div>
+          <div class="venture-body">
+            <h2 class="venture-name">
+              Covenex Labs
+            </h2>
+            <p class="venture-company">
+              Covenex Labs Inc., Philippines
+            </p>
+            <p class="venture-desc">
+              Covenex Labs is a digital infrastructure company developing secure, programmable and independently verifiable systems for enterprises and governments. Its flagship product, Covenium, leverages the proven architecture of Bitcoin Cash to deliver enterprise-grade blockchain infrastructure for data integrity, operational resilience and digital sovereignty.
+            </p>
+            <span class="venture-link">CovenexLabs.com</span>
           </div>
         </a>
       </b-col>
