@@ -42,8 +42,7 @@ export default {
         { name: 'Sherel Jade Calixto', role: 'Software Developer', image: require('../assets/team/sherel.png') },
         { name: 'Arvin Lesigues', role: 'Software Developer', image: require('../assets/team/arvin.png') },
         { name: 'Carl Joshua Regis', role: 'Software Developer', image: require('../assets/team/carl.png') },
-        { name: 'Drake Carcellar', role: 'Software Developer', image: require('../assets/team/drake.png') },
-        { name: 'John Anthony Dilao', role: 'Software Developer', image: require('../assets/team/nio.png') }
+        { name: 'Drake Carcellar', role: 'Software Developer', image: require('../assets/team/drake.png') }
       ]
     }
   }
