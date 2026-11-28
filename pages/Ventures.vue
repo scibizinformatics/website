@@ -7,115 +7,88 @@
       <div class="hero-divider" />
     </div>
 
-    <b-container>
-      <b-row style="margin-top: 20px;" class="featured-row" data-aos="fade-up" data-aos-duration="1000" data-aos-once="false">
-        <b-col sm="12" md="3" class="featured">
-          LAUNCHED VENTURES
-        </b-col>
-      </b-row>
-      <b-row class="portfolio-item" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1000" data-aos-once="false">
-        <b-col sm="12" md="6">
-          <h6>
-            <i><a href="https://www.paytaca.com/" target="_blank">Paytaca.com</a></i>
-          </h6>
-          <h4>Paytaca</h4>
-          <p class="company-info">
-            Paytaca Inc., Philippines
-          </p>
-          <p>
-            Paytaca is a decentralized financial ecosystem anchored on a powerful Bitcoin Cash super app, built to let the world experience the security, convenience, and efficiency of a truly modern digital currency system. It combines a non-custodial wallet with tools for merchant payments, peer-to-peer exchange, token utilities, and more—empowering individuals and businesses to transact freely and seamlessly. With a vision to restore financial sovereignty and eliminate barriers in commerce, Paytaca brings real-world utility to crypto and reshapes how people send, spend, and receive money—on their own terms.
-          </p>
-        </b-col>
-        <b-col sm="12" md="6">
-          <a href="https://www.paytaca.com/" target="_blank">
-            <img class="portfolio-img" src="~/assets/portfolio/paytaca.jpg" width="100%">
-          </a>
-        </b-col>
-      </b-row>
-      <b-row class="portfolio-item" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000" data-aos-once="false">
-        <b-col sm="12" md="6">
-          <h6>
-            <i><a href="https://purelypeer.cash/" target="_blank">PurelyPeer.cash</a></i>
-          </h6>
-          <h4>Purely Peer</h4>
-          <p class="company-info">
-            Peer Quest Ventures Ltd., Hong Kong
-          </p>
-          <p>PurelyPeer is an innovative platform that combines geolocation gaming with digital finance. At its core, it's a digital wallet that enables users to create and participate in location-based quests. These quests involve strategically placed Bitcoin Cash (BCH) cashdrops in real-world locations, creating a unique blend of digital treasure hunting and micro-advertising. The platform fosters a vibrant peer-to-peer economy by encouraging users to spend their collected BCH at participating merchants. Through this gamified approach, PurelyPeer not only builds an engaging virtual community but also drives real-world economic activity, making cryptocurrency more accessible and fun for everyone.</p>
-        </b-col>
-        <b-col sm="12" md="6">
-          <a href="https://purelypeer.cash/" target="_blank">
-            <img class="portfolio-img" src="~/assets/portfolio/purelypeer.jpg" width="100%">
-          </a>
-        </b-col>
-      </b-row>
-    </b-container>
+    <b-row class="venture-grid">
+      <b-col
+        sm="12"
+        md="6"
+        class="venture-col"
+        data-aos="fade-up"
+        data-aos-duration="800"
+        data-aos-offset="120"
+      >
+        <a class="venture-card" href="https://www.paytaca.com/" target="_blank" rel="noopener">
+          <div class="venture-media">
+            <img src="~/assets/portfolio/paytaca.jpg" alt="Paytaca Bitcoin Cash wallet app">
+          </div>
+          <div class="venture-body">
+            <h2 class="venture-name">
+              Paytaca
+            </h2>
+            <p class="venture-company">
+              Paytaca Inc., Philippines
+            </p>
+            <p class="venture-desc">
+              Paytaca is a decentralized financial ecosystem anchored on a powerful Bitcoin Cash super app, built to let the world experience the security, convenience, and efficiency of a truly modern digital currency system. It combines a non-custodial wallet with tools for merchant payments, peer-to-peer exchange, token utilities, and more—empowering individuals and businesses to transact freely and seamlessly.
+            </p>
+            <span class="venture-link">Paytaca.com</span>
+          </div>
+        </a>
+      </b-col>
 
-    <b-container>
-      <b-row style="margin-top: 50px;" class="featured-row" data-aos="fade-up" data-aos-duration="1000" data-aos-once="false">
-        <b-col sm="12" md="3" class="featured">
-          PROTOTYPING STAGE
-        </b-col>
-      </b-row>
-      <b-row class="portfolio-item" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1000" data-aos-once="false">
-        <b-col sm="12" md="6">
-          <h6>
-            <i><a href="https://wageyapp.com" target="_blank">WageyApp.com</a></i>
-          </h6>
-          <h4>Wagey</h4>
-          <p>Wagey is a payroll and workforce management platform that streamlines attendance tracking and payroll processing for businesses of all sizes. With GPS-enabled clock-ins, QR-based attendance, and flexible scheduling, it ensures accurate time tracking and effortless payroll computation, including automated 13th month pay and exportable reports. Blockchain-based anti-tampering adds an extra layer of trust, giving organizations confidence in every payroll cycle.</p>
-        </b-col>
-        <b-col sm="12" md="6">
-          <h6>
-            <i><a href="https://workhippo.app/" target="_blank">WorkHippo.app</a></i>
-          </h6>
-          <h4>WorkHippo</h4>
-          <p>WorkHippo is a crypto-native freelancing platform that revolutionizes the way freelancers and clients connect and transact. Built on blockchain technology, it enables secure, transparent, and instant payments in cryptocurrency, eliminating traditional payment barriers and high transaction fees. The platform combines the flexibility of freelance work with the efficiency of blockchain payments, creating a seamless experience for both freelancers and employers in the digital economy.</p>
-        </b-col>
-      </b-row>
-      <b-row class="portfolio-item" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000" data-aos-once="false">
-        <b-col sm="12" md="6">
-          <h6>
-            <i><a href="https://agentmarket.cash" target="_blank">AgentMarket.cash</a></i>
-          </h6>
-          <h4>AgentMarket</h4>
-          <p>AgentMarket is a freelance marketplace purpose-built for AI agents and AI–human hybrid workers. It provides a crypto-native environment where autonomous agents can list capabilities, negotiate terms, execute tasks, and settle payments without human intermediation. Bitcoin Cash micropayments enable per-task pricing at a scale traditional platforms can't support, while transparent on-chain reputation tracking lets clients evaluate agent reliability with confidence.</p>
-        </b-col>
-        <b-col sm="12" md="6">
-          <h6>
-            <i><a href="https://eparkmo.com" target="_blank">eParkMo.com</a></i>
-          </h6>
-          <h4>eParkMo</h4>
-          <p>eParkMo is an API-first booking platform for parking spaces that enables service booking apps and web applications to seamlessly integrate parking functionality into their ecosystems. Built with developers in mind, eParkMo provides a comprehensive RESTful API that allows any platform to offer parking reservations without building the infrastructure from scratch. The platform connects parking space owners with drivers, optimizing utilization rates and reducing urban congestion through real-time availability, dynamic pricing, and automated reservation management.</p>
-        </b-col>
-      </b-row>
-    </b-container>
+      <b-col
+        sm="12"
+        md="6"
+        class="venture-col"
+        data-aos="fade-up"
+        data-aos-duration="800"
+        data-aos-offset="120"
+      >
+        <a class="venture-card" href="https://purelypeer.cash/" target="_blank" rel="noopener">
+          <div class="venture-media">
+            <img src="~/assets/portfolio/purelypeer.jpg" alt="PurelyPeer geolocation quests app">
+          </div>
+          <div class="venture-body">
+            <h2 class="venture-name">
+              Purely Peer
+            </h2>
+            <p class="venture-company">
+              Peer Quest Ventures Ltd., Hong Kong
+            </p>
+            <p class="venture-desc">
+              PurelyPeer combines geolocation gaming with digital finance. At its core it is a digital wallet that enables users to create and participate in location-based quests, with Bitcoin Cash cashdrops placed in real-world locations — a blend of digital treasure hunting and micro-advertising that drives real-world economic activity at participating merchants.
+            </p>
+            <span class="venture-link">PurelyPeer.cash</span>
+          </div>
+        </a>
+      </b-col>
 
-    <!--
-    <b-container>
-      <b-row style="margin-top: 50px;" class="featured-row" data-aos="fade-up" data-aos-duration="1000" data-aos-once="false">
-        <b-col sm="12" md="3" class="featured">
-          IDEATION STAGE
-        </b-col>
-      </b-row>
-      <b-row class="portfolio-item" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1000" data-aos-once="false">
-        <b-col sm="12" md="6">
-          <h6>
-            <i><a href="https://www.sophrobiome.com" target="_blank">SophroBiome.com</a></i>
-          </h6>
-          <h4>SophroBiome</h4>
-          <p>SophroBiome is a biotechnology venture redefining gut health by restoring the vital symbiosis between humans and their microbiomes—essential to physical, mental, and metabolic well-being. Through personalized diagnostics, digital tracking, and microbiome-based therapeutics, we empower individuals to take control of their health. Powered by a decentralized research platform, SophroBiome brings together patients, scientists, and clinicians in an open, incentivized ecosystem that accelerates discovery through tokenized participation, open data, and transparent governance.</p>
-        </b-col>
-        <b-col sm="12" md="6">
-          <h6>
-            <i><a href="https://www.ainomica.cloud" target="_blank">Ainomica.cloud</a></i>
-          </h6>
-          <h4>Ainomica</h4>
-          <p>Ainomica is an AI-powered coding platform designed as a real-time compute economy, where users pay based on actual usage rather than flat subscriptions. It combines intelligent model routing with GPU infrastructure to deliver high-performance coding assistance while optimizing cost efficiency. By integrating Bitcoin Cash (BCH) for micropayments, Ainomica enables precise, per-task billing and even supports autonomous agent-to-agent transactions. The result is a system where AI usage, pricing, and computation are tightly aligned—turning software development into a programmable economic workflow.</p>
-        </b-col>
-      </b-row>
-    </b-container>
-    -->
+      <b-col
+        sm="12"
+        md="6"
+        class="venture-col"
+        data-aos="fade-up"
+        data-aos-duration="800"
+        data-aos-offset="120"
+      >
+        <a class="venture-card" href="https://wageyapp.com" target="_blank" rel="noopener">
+          <div class="venture-media venture-media--wordmark">
+            <span class="venture-wordmark">Wagey</span>
+          </div>
+          <div class="venture-body">
+            <h2 class="venture-name">
+              Wagey
+            </h2>
+            <p class="venture-company">
+              Wagey Solutions Incorporated, Philippines
+            </p>
+            <p class="venture-desc">
+              Wagey is a payroll and workforce management platform that streamlines attendance tracking and payroll processing for businesses of all sizes. With GPS-enabled clock-ins, QR-based attendance, and flexible scheduling, it ensures accurate time tracking and effortless payroll computation, including automated 13th month pay and exportable reports.
+            </p>
+            <span class="venture-link">WageyApp.com</span>
+          </div>
+        </a>
+      </b-col>
+    </b-row>
   </div>
 </template>
 
@@ -132,7 +105,7 @@ export default {
         {
           hid: 'description',
           name: 'description',
-          content: 'Explore SciBiz Informatics\' portfolio of innovative ventures, from launched products to prototypes in development. Discover how we\'re building the future of technology.'
+          content: 'Explore SciBiz Informatics\' portfolio of ventures. Discover how we\'re building the future of technology.'
         },
         {
           hid: 'og:title',
@@ -142,7 +115,7 @@ export default {
         {
           hid: 'og:description',
           property: 'og:description',
-          content: 'Explore SciBiz Informatics\' portfolio of innovative ventures, from launched products to prototypes in development. Discover how we\'re building the future of technology.'
+          content: 'Explore SciBiz Informatics\' portfolio of ventures. Discover how we\'re building the future of technology.'
         },
         {
           hid: 'og:type',
@@ -173,56 +146,122 @@ export default {
   background: #5fbcd3;
   margin: 20px auto;
 }
-.portfolio-img {
-  transition: border 1s;
-  transition: filter 1s;
-  transition: -webkit-filter 1s;
+
+.venture-grid {
+  margin-top: 20px;
 }
-.portfolio-img:hover {
-  -webkit-filter: grayscale(100%);
-  filter: grayscale(100%);
-  border: 1px solid #0044aa;
+
+.venture-col {
+  display: flex;
+  margin-bottom: 30px;
 }
-.portfolio-item {
-  margin-top: 0px;
-  background: rgba(0, 68, 170, 0.05);
-  padding: 35px 10px;
-}
-.featured-row {
-  margin-top: 0px;
-  background: rgba(0, 68, 170, 0.05);
-}
-.featured {
-  color: white;
-  background: #5fbcd3;
-  padding: 10px 8px;
-  text-align: center;
-}
-#more-info {
-  background: #e2e2e2;
-  color: gray;
-  border: 0;
+
+.venture-card {
+  display: flex;
+  flex-direction: column;
   width: 100%;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
-#more-info:hover {
-  background: #808080;
-  color: white;
-}
-.company-info {
-  color: #666;
-  font-style: italic;
-  margin-bottom: 1rem;
-}
-h1, h2, h3, h4 {
-  color: #0044aa;
-}
-h6 a {
-  color: inherit;
+
+.venture-card:hover,
+.venture-card:focus-visible {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 28px rgba(0, 68, 170, 0.16);
   text-decoration: none;
 }
 
-h6 a:hover {
+.venture-media {
+  position: relative;
+  overflow: hidden;
+  background: #f1f4f9;
+}
+
+.venture-media::before {
+  content: '';
+  display: block;
+  padding-top: 38%;
+}
+
+.venture-media img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.venture-media--wordmark {
+  background: linear-gradient(135deg, #0044aa 0%, #2b7fc4 55%, #5fbcd3 100%);
+}
+
+.venture-wordmark {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  transform: translateY(-50%);
+  text-align: center;
+  color: #fff;
+  font-size: 2.1rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.venture-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 26px 28px 28px;
+}
+
+.venture-name {
   color: #0044aa;
-  text-decoration: underline;
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.venture-company {
+  color: #6c757d;
+  font-style: italic;
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+}
+
+.venture-desc {
+  color: #495057;
+  line-height: 1.65;
+  margin-bottom: 20px;
+}
+
+.venture-link {
+  margin-top: auto;
+  align-self: flex-start;
+  color: #0044aa;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-bottom: 2px solid #5fbcd3;
+  padding-bottom: 2px;
+}
+
+@media (max-width: 767.98px) {
+  .ventures-page {
+    padding: 24px 15px;
+  }
+
+  .venture-body {
+    padding: 22px 20px 24px;
+  }
+
+  .venture-media img {
+    object-fit: contain;
+    background: #f1f4f9;
+  }
 }
 </style>
